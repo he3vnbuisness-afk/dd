@@ -5,7 +5,7 @@
 # 🎰 HackClubbieHakari
 
 **An economy and gambling Slack bot that is totally not rigged.**  
-*We are ascending to gamble heaven with this bot.*
+*P.S I do not support Gambling,Do not gamble until you are 21+.This is a realistic simulation of a capitalist system.*
 
 [![Built for Hack Club](https://img.shields.io/badge/Built%20for-Hack%20Club-ec3750?style=for-the-badge&logo=hackclub&logoColor=white)](https://hackclub.com)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
@@ -15,20 +15,14 @@
 
 ---
 
-### 📖 About the Project
-
-HackClubbieHakari is a fast-paced Slack economy and casino bot built in Python. Whether you want to grind safe jobs, pull off risky heists against other workspace members, or open a live multiplayer roulette table right inside a Slack channel, this bot turns any workspace into an active, competitive economy. 
-
-Everything is built around interactive Slack slash commands, ephemeral messages (so your solo losses stay private), and real-time buttons and dropdowns. Type `/` in any Slack message box to see every available command, or run `/ecohelp` inside Slack at any time to pull up the full guide.
-
-> [!NOTE]
-> **Good to Know:** Bets accept plain numbers, `half`, `all`, or shorthand suffixes like `k`, `m`, `b`, `t`, `q`, `qi`, `z`, and `y` (so `9qi` equals `9,000,000,000,000,000,000`). There are no maximum bet limits, though payouts scale down slightly once you pass 100k so nobody snowballs forever.
+### How and Why I built it
+I built Hakari using Slack bolt library or framework on python and i used sqlite as a database and everyone keeps breaking it... I built it to add in a bit of fun to the channels of Slack and teach people about the economy of the living world.
 
 ---
 
-### 🎮 Live Gameplay & Features
+### What it can do....
 
-#### Solo Casino & Multiplayer Tables
+#### Games like roulette
 ![Casino & Roulette Screenshot](https://placehold.co/900x350/1b2838/ffffff?text=Screenshot:+Blackjack+Buttons+%26+Live+Shared+Roulette+Table)
 
 Play private games against the house where only you can see the outcome, or start shared tables where the whole channel can jump in before the wheel spins. In **Roulette**, the first bet opens a live table and anyone else has 15 seconds after the last bet (up to 60 seconds total) to place their own chips before everyone gets paid out simultaneously.
@@ -48,30 +42,7 @@ Keep your cash moving—money sitting in your wallet can be stolen at any time, 
 * **Head-to-Head PvP:** Challenge workspace members to `/rps @user [bet]` (Rock Paper Scissors) or `/ttt @user [bet]` (Tic Tac Toe with an interactive square-picker dropdown). The winner takes 2x the bet. Need a tiebreaker? Run `/roll [max]` or `/roll pizza, more pizza, pineapple`.
 * **Item Shop:** Browse perks and items with `/catalog [item]`, purchase gear with `/buy <item> [amount]`, and manage your stash via `/inventory` and `/use <item> [amount]`.
 
----
 
-### 💬 Reviews
-
-> *"Perfect for when you need to just take a few minutes away from coding and lose your entire life savings on a 19-36 roulette spin."*  
-> **— Hack Club Slack Member**
-
-> *"A relaxing little bot where all you have to do is type `/crime` every 60 seconds and pray you don't get fined."*  
-> **— Local Workspace Degenerate**
-
-> *"The shared roulette tables and PvP tic-tac-toe matches are a serious time sink — you've been warned."*  
-> **— Server Leaderboard #1**
-
----
-
-### 🗺️ Roadmap
-
-![Roadmap Graphic](https://placehold.co/900x220/1b2838/66c0f4?text=1.1+Custom+Shop+Items+%E2%80%94+1.2+Tournaments+%26+Streaks+%E2%80%94+1.3+Stock+Market+%E2%80%94+Future+More+Games)
-
-| v1.1 — Economy Depth | v1.2 — Social & Streaks | v1.3 — Market Chaos | Future |
-| :--- | :--- | :--- | :--- |
-| • Custom shop power-ups<br>• Robbery shield items<br>• Expanded `/stats` graphs | • Daily login streaks<br>• Multi-player poker tables<br>• Seasonal leaderboards | • Simulated workspace stocks<br>• Custom server jackpots<br>• Automated heist events | • More mini-games<br>• Trading & auctions<br>• Prestiges |
-
----
 
 ### 🛠️ How I Built It & How to Run It
 
