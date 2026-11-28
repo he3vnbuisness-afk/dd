@@ -29,8 +29,6 @@ A rezero glaze site and a reader for anyone who wants to read a little bit of th
 
 ---
 
-<div align="center">
-
 ## Screenshots
 
 <img src="ss2.png" alt="Screenshot 2" />
@@ -48,5 +46,3 @@ and thanks to claude for making the gallery/character page and helping me with r
 ## license
 
 re:book is licensed under the [MIT License](LICENSE).
-
-</div>
