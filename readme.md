@@ -19,7 +19,7 @@
 
 ## Screenshots
 
-<img src="https://ibb.co/hJtSZXBw" alt="Screenshot 2" />
+<img src="https://i.ibb.co/1twkdsrj/Screenshot-2026-11-28-153902.png" alt="Screenshot 2" />
 <img src="https://i.ibb.co/ZRysX4b6/Screenshot-2026-11-28-154027.png" alt="Screenshot 4" />
 
 ## How I built
