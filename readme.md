@@ -1,6 +1,6 @@
 <div align="center">
 
-![HackClubbieHakari Banner](https://www.youtube.com/watch?v=6lsubL4rq4A)
+![HackClubbieHakari Banner](https://i.ytimg.com/vi/6lsubL4rq4A/maxresdefault.jpg)
 
 # Hakari
 
