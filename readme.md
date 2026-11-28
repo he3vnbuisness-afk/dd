@@ -11,18 +11,6 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Slack Bolt](https://img.shields.io/badge/Slack-Bolt%20API-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://api.slack.com)
 
-# Aroe
-
-<img src="ss1.jpeg" alt="aroe" />
-
-<a href="https://github.com/he3vn/ReBook">github</a> · <a href="https://re-bookk.netlify.app/">itry</a>
-
-<img src="ss3.jpeg" alt="aroe" width="800" />
-
-**Re:zero glaze site.**
-
-A rezero glaze site and a reader for anyone who wants to read a little bit of the novels,I bought the books and dumped it,I dont endorse piracy(github dont nuke my site pls).
-
 > Made with love.
 
 </div>
