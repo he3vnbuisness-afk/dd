@@ -5,7 +5,7 @@
 # Hakari
 
 **An economy Slack bot that is totally not rigged.**  
-*P.S I do not support Gambling,Do not gamble until you are 21+.This is a realistic simulation of a capitalist system.*
+*P.S: I do not support Gambling,Do not gamble until you are 21+.This is a realistic simulation of a capitalist system.*
 
 [![Built for Hack Club](https://img.shields.io/badge/Built%20for-Hack%20Club-ec3750?style=for-the-badge&logo=hackclub&logoColor=white)](https://hackclub.com)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
