@@ -1,8 +1,8 @@
 <div align="center">
 
-![HackClubbieHakari Banner](https://placehold.co/1000x300/171a21/66c0f4?text=HackClubbieHakari+%E2%80%94+The+Slack+Economy+%26+Casino+Bot)
+![HackClubbieHakari Banner](https://www.youtube.com/watch?v=6lsubL4rq4A)
 
-# 🎰 HackClubbieHakari
+# Hakari
 
 **An economy and gambling Slack bot that is totally not rigged.**  
 *P.S I do not support Gambling,Do not gamble until you are 21+.This is a realistic simulation of a capitalist system.*
