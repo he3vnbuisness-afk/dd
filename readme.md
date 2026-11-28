@@ -19,8 +19,8 @@
 
 ## Screenshots
 
-<img src="ss2.png" alt="Screenshot 2" />
-<img src="ss4.png" alt="Screenshot 4" />
+<img src="https://ibb.co/hJtSZXBw" alt="Screenshot 2" />
+<img src="https://ibb.co/HLmv4w9D" alt="Screenshot 4" />
 
 ## How I built
 
