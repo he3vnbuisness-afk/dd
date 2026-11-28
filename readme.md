@@ -11,7 +11,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Slack Bolt](https://img.shields.io/badge/Slack-Bolt%20API-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://api.slack.com)
 
-> Made with love.
+> Gamble with all of your soul.
 
 </div>
 
@@ -23,14 +23,11 @@
 <img src="https://i.ibb.co/ZRysX4b6/Screenshot-2026-11-28-154027.png" alt="Screenshot 4" />
 
 ## How I built
-
-Rebook was built using webflow export from another site since im not the best at css and me ovverriding that css with reboot so i was basically molding it from a base site you can check it out here:https://www.lesintranquilles.com/. and then html and js.
+Hakari was built using python especially the slack library and sqlite to hold the numbers which eventually overflowed and I had to stop it at quintillions which people even broke.I built it to create a fun bot everyone could enjoy and recreate a safe capitalist economy
 
 ## thanks
-
-assets were made taken from the anime
-and thanks to claude for making the gallery/character page and helping me with research
+No assets were used I used claude to make the texts a little better but its not in the repo.
 
 ## license
 
-re:book is licensed under the [MIT License](LICENSE).
+Hakari is under the Freedom Gambling and Misery License
